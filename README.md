@@ -9,14 +9,14 @@ I am a technology executive, founder and digital ecosystem builder. As a fractio
 <!-- buildstats:start -->
 | Since 28 February 2026 | |
 | --- | --- |
-| Parallel time multiplier | **1.9×** (3,110 hours of work from 1,647 clock hours) |
+| Parallel time multiplier | **1.9×** (3,146 hours of work from 1,666 clock hours) |
 | Most agent sessions at once | 14 |
-| Sessions · prompts | 1,933 · 33,402 |
-| Commits · lines changed | 7,200 · 5.8M |
-| Tokens processed | 68.5B |
-| November 2026 so far | 2.6× parallel, 919 commits |
+| Sessions · prompts | 2,017 · 33,634 |
+| Commits · lines changed | 7,358 · 5.9M |
+| Tokens processed | 70.3B |
+| December 2026 so far | 2.1× parallel, 34 commits |
 
-<sub>Updated 2026-11-30 by [buildstats](https://github.com/iamkessdaniel/buildstats). Grouped totals only: no project names, prompts or code. Full dashboard: [kessdaniel.com/build](https://kessdaniel.com/build)</sub>
+<sub>Updated 2026-12-01 by [buildstats](https://github.com/iamkessdaniel/buildstats). Grouped totals only: no project names, prompts or code. Full dashboard: [kessdaniel.com/build](https://kessdaniel.com/build)</sub>
 <!-- buildstats:end -->
 
 [kessdaniel.com](https://kessdaniel.com) · [Writing](https://kessdaniel.com/writing.html) · [LinkedIn](https://www.linkedin.com/in/kmajemite/)
